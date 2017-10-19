@@ -7,4 +7,4 @@ Our solution is much more pragmatic, and is an heuristic or "rule of thumb" solu
 Provided they can save fuel costs and time on the road, they don't care if the driver passes one of his delivery points on the way back to the depot.
 By taking this approach, we can solve the problem with a series of easy to understand steps.
 
-A complete explanation of this code and how to apply heuristics to solving the problem can be found [here](https://iocog.com/Example.html!#7)
+A complete explanation of this code and how to apply heuristics to solving the problem can be found [here](https://iocog.com/Example.html#!7)
